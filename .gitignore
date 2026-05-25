@@ -1,0 +1,14 @@
+# data files (recreate with src/download_data.py)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# credentials — never commit
+kaggle.json
+.kaggle/

@@ -1,0 +1,9 @@
+# Data acquisition
+kaggle
+
+# Data processing
+pandas
+numpy
+
+# Run real SQL on the local CSVs without a database server
+duckdb
