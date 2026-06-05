@@ -12,3 +12,6 @@ __pycache__/
 # credentials — never commit
 kaggle.json
 .kaggle/
+
+# tableau lock files (created while a workbook is open, deleted on close)
+tableau/~*.twbr

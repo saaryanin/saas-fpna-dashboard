@@ -4,11 +4,20 @@ export_views.py  |  SaaS FP&A dashboard
 Reads the metric VIEWS from the DuckDB database and writes each one to a CSV
 in data/processed/ for Tableau to pick up.
 
-Run order for the whole project:
-    1) src/download_data.py   -> raw CSVs into data/raw/
-    2) src/load_data.py       -> data/raw/*.csv loaded into data/saas.duckdb
-    3) sql/01..05 .sql        -> create the views (run in DBeaver)
-    4) src/export_views.py    -> this script: views -> data/processed/*.csv
+This is usually the ONLY script you need to run after cloning the repo
+(because data/saas.duckdb is committed and already contains all raw tables + views).
+
+Two common paths:
+
+A. Quick start (recommended for most people):
+   Just run this script. It will create data/processed/ and export the CSVs
+   that the Tableau workbook expects.
+
+B. Full reproduction from original Kaggle data:
+   1) src/download_data.py   -> raw CSVs into data/raw/
+   2) src/load_data.py       -> load CSVs into (fresh) data/saas.duckdb
+   3) sql/01..05 .sql        -> (re)create the views using a DuckDB client
+   4) src/export_views.py    -> views -> data/processed/*.csv
 
 NOTE: DuckDB is single-writer. This script opens the DB READ-ONLY so it won't
 fight DBeaver for the file, but if DBeaver still holds a read-write lock you may

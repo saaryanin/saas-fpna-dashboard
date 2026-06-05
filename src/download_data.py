@@ -1,4 +1,9 @@
-"""Download the SaaS subscription dataset from Kaggle into data/raw."""
+"""Download the SaaS subscription dataset from Kaggle into data/raw/.
+
+This is the first step of the full "from scratch" pipeline.
+Requires a Kaggle account + API token (kaggle.json).
+Creates the data/raw/ folder automatically if missing.
+"""
 from pathlib import Path
 from kaggle.api.kaggle_api_extended import KaggleApi
 

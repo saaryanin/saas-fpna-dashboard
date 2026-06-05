@@ -1,0 +1,3063 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location derived-from='https://public.tableau.com/workbooks/saas-fpna-dashboard?rev=1.2' id='saas-fpna-dashboard' path='/workbooks' revision='1.4' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='revenue_churn_monthly' inline='true' name='federated.000k9gl01a1w6r1g2h9ma0loopd3' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='revenue_churn_monthly' name='textscan.1yz101k0vgy8o01fsv7vl0e5lj8x'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='revenue_churn_monthly.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1yz101k0vgy8o01fsv7vl0e5lj8x' name='revenue_churn_monthly.csv' table='[revenue_churn_monthly#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='month_start' ordinal='0' />
+            <column datatype='integer' name='starting_mrr' ordinal='1' />
+            <column datatype='integer' name='churned_mrr' ordinal='2' />
+            <column datatype='real' name='gross_rev_churn_rate' ordinal='3' />
+            <column datatype='real' name='gross_rev_retention_rate' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[revenue_churn_monthly.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[revenue_churn_monthly.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revenue_churn_monthly.csv_384A9A08EDC5412D95C30C66DA1A388C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>starting_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[starting_mrr]</local-name>
+            <parent-name>[revenue_churn_monthly.csv]</parent-name>
+            <remote-alias>starting_mrr</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revenue_churn_monthly.csv_384A9A08EDC5412D95C30C66DA1A388C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>churned_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[churned_mrr]</local-name>
+            <parent-name>[revenue_churn_monthly.csv]</parent-name>
+            <remote-alias>churned_mrr</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revenue_churn_monthly.csv_384A9A08EDC5412D95C30C66DA1A388C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gross_rev_churn_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gross_rev_churn_rate]</local-name>
+            <parent-name>[revenue_churn_monthly.csv]</parent-name>
+            <remote-alias>gross_rev_churn_rate</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revenue_churn_monthly.csv_384A9A08EDC5412D95C30C66DA1A388C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gross_rev_retention_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gross_rev_retention_rate]</local-name>
+            <parent-name>[revenue_churn_monthly.csv]</parent-name>
+            <remote-alias>gross_rev_retention_rate</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revenue_churn_monthly.csv_384A9A08EDC5412D95C30C66DA1A388C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:churned_mrr:qk]&quot;' value='Churnned MRR ($)' />
+          <alias key='&quot;[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]&quot;' value='Churn rate (%)' />
+        </aliases>
+      </column>
+      <column caption='revenue_churn_monthly.csv' datatype='table' name='[__tableau_internal_object_id__].[revenue_churn_monthly.csv_384A9A08EDC5412D95C30C66DA1A388C]' role='measure' type='quantitative' />
+      <column caption='Churned Mrr' datatype='integer' name='[churned_mrr]' role='measure' type='quantitative' />
+      <column caption='Gross Rev Churn Rate' datatype='real' name='[gross_rev_churn_rate]' role='measure' type='quantitative' />
+      <column caption='Gross Rev Retention Rate' datatype='real' name='[gross_rev_retention_rate]' role='measure' type='quantitative' />
+      <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+      <column caption='Starting Mrr' datatype='integer' name='[starting_mrr]' role='measure' type='quantitative' />
+      <column-instance column='[churned_mrr]' derivation='Avg' name='[avg:churned_mrr:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[gross_rev_churn_rate]' derivation='Avg' name='[avg:gross_rev_churn_rate:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[gross_rev_churn_rate]' derivation='Sum' name='[sum:gross_rev_churn_rate:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_1lbbb0c1lftz8g1ejt7iw0blmyki.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/25/2026 10:18:25 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_start</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_start</remote-alias>
+              <ordinal>0</ordinal>
+              <family>revenue_churn_monthly.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>starting_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[starting_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>starting_mrr</remote-alias>
+              <ordinal>1</ordinal>
+              <family>revenue_churn_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>churned_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[churned_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>churned_mrr</remote-alias>
+              <ordinal>2</ordinal>
+              <family>revenue_churn_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gross_rev_churn_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[gross_rev_churn_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gross_rev_churn_rate</remote-alias>
+              <ordinal>3</ordinal>
+              <family>revenue_churn_monthly.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gross_rev_retention_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[gross_rev_retention_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gross_rev_retention_rate</remote-alias>
+              <ordinal>4</ordinal>
+              <family>revenue_churn_monthly.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:churned_mrr:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.000k9gl01a1w6r1g2h9ma0loopd3].[sum:gross_rev_churn_rate:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='revenue_churn_monthly.csv' id='revenue_churn_monthly.csv_384A9A08EDC5412D95C30C66DA1A388C'>
+            <properties context=''>
+              <relation connection='textscan.1yz101k0vgy8o01fsv7vl0e5lj8x' name='revenue_churn_monthly.csv' table='[revenue_churn_monthly#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='month_start' ordinal='0' />
+                  <column datatype='integer' name='starting_mrr' ordinal='1' />
+                  <column datatype='integer' name='churned_mrr' ordinal='2' />
+                  <column datatype='real' name='gross_rev_churn_rate' ordinal='3' />
+                  <column datatype='real' name='gross_rev_retention_rate' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='mrr_monthly_by_plan' inline='true' name='federated.08sm9cg0c2my9e16c0a8z0r9ywxx' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='mrr_monthly_by_plan' name='textscan.1int9gr1g9y4bf1fl1d3a05tffk1'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='mrr_monthly_by_plan.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1int9gr1g9y4bf1fl1d3a05tffk1' name='mrr_monthly_by_plan.csv' table='[mrr_monthly_by_plan#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='month_start' ordinal='0' />
+            <column datatype='string' name='plan_tier' ordinal='1' />
+            <column datatype='integer' name='active_subscriptions' ordinal='2' />
+            <column datatype='integer' name='mrr' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[mrr_monthly_by_plan.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[mrr_monthly_by_plan.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>plan_tier</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[plan_tier]</local-name>
+            <parent-name>[mrr_monthly_by_plan.csv]</parent-name>
+            <remote-alias>plan_tier</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>active_subscriptions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[active_subscriptions]</local-name>
+            <parent-name>[mrr_monthly_by_plan.csv]</parent-name>
+            <remote-alias>active_subscriptions</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mrr]</local-name>
+            <parent-name>[mrr_monthly_by_plan.csv]</parent-name>
+            <remote-alias>mrr</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='mrr_monthly_by_plan.csv' datatype='table' name='[__tableau_internal_object_id__].[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]' role='measure' type='quantitative' />
+      <column caption='Active Subscriptions' datatype='integer' name='[active_subscriptions]' role='measure' type='quantitative' />
+      <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+      <column caption='Mrr' datatype='integer' name='[mrr]' role='measure' type='quantitative' />
+      <column caption='Plan Tier' datatype='string' name='[plan_tier]' role='dimension' type='nominal' />
+      <column-instance column='[__tableau_internal_object_id__].[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[mrr]' derivation='Avg' name='[avg:mrr:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[plan_tier]' derivation='None' name='[none:plan_tier:nk]' pivot='key' type='nominal' />
+      <column-instance column='[active_subscriptions]' derivation='Sum' name='[sum:active_subscriptions:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[mrr]' derivation='Sum' name='[sum:mrr:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_0qrw2ej04u6tfx1d3tl0r11vct8a.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/05/2026 10:53:01 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_start</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_start</remote-alias>
+              <ordinal>0</ordinal>
+              <family>mrr_monthly_by_plan.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>plan_tier</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[plan_tier]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>plan_tier</remote-alias>
+              <ordinal>1</ordinal>
+              <family>mrr_monthly_by_plan.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>active_subscriptions</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_subscriptions]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_subscriptions</remote-alias>
+              <ordinal>2</ordinal>
+              <family>mrr_monthly_by_plan.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>69</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mrr</remote-alias>
+              <ordinal>3</ordinal>
+              <family>mrr_monthly_by_plan.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>72</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[__tableau_internal_object_id__].[cnt:mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[sum:active_subscriptions:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[avg:mrr:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[sum:mrr:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:plan_tier:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Basic&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Pro&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Enterprise&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='mrr_monthly_by_plan.csv' id='mrr_monthly_by_plan.csv_12D4524391E244699378290DBB7EF68F'>
+            <properties context=''>
+              <relation connection='textscan.1int9gr1g9y4bf1fl1d3a05tffk1' name='mrr_monthly_by_plan.csv' table='[mrr_monthly_by_plan#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='month_start' ordinal='0' />
+                  <column datatype='string' name='plan_tier' ordinal='1' />
+                  <column datatype='integer' name='active_subscriptions' ordinal='2' />
+                  <column datatype='integer' name='mrr' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='mrr_monthly' inline='true' name='federated.09hs2c70di3qnr1ea9sp00m0uo7r' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='mrr_monthly' name='textscan.0ui4vk31uejy4616o15tz19e0vc1'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='mrr_monthly.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0ui4vk31uejy4616o15tz19e0vc1' name='mrr_monthly.csv' table='[mrr_monthly#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='month_start' ordinal='0' />
+            <column datatype='integer' name='active_subscriptions' ordinal='1' />
+            <column datatype='integer' name='active_accounts' ordinal='2' />
+            <column datatype='integer' name='mrr' ordinal='3' />
+            <column datatype='integer' name='arr' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[mrr_monthly.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[mrr_monthly.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>active_subscriptions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[active_subscriptions]</local-name>
+            <parent-name>[mrr_monthly.csv]</parent-name>
+            <remote-alias>active_subscriptions</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>active_accounts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[active_accounts]</local-name>
+            <parent-name>[mrr_monthly.csv]</parent-name>
+            <remote-alias>active_accounts</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mrr]</local-name>
+            <parent-name>[mrr_monthly.csv]</parent-name>
+            <remote-alias>mrr</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[arr]</local-name>
+            <parent-name>[mrr_monthly.csv]</parent-name>
+            <remote-alias>arr</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='mrr_monthly.csv' datatype='table' name='[__tableau_internal_object_id__].[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]' role='measure' type='quantitative' />
+      <column caption='Active Accounts' datatype='integer' name='[active_accounts]' role='measure' type='quantitative' />
+      <column caption='Active Subscriptions' datatype='integer' name='[active_subscriptions]' role='measure' type='quantitative' />
+      <column caption='Arr' datatype='integer' name='[arr]' role='measure' type='quantitative' />
+      <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+      <column caption='Mrr' datatype='integer' name='[mrr]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_0fklh0i0pytb6v17t9o0b1ctw0xv.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/25/2026 10:18:05 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_start</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_start</remote-alias>
+              <ordinal>0</ordinal>
+              <family>mrr_monthly.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>active_subscriptions</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_subscriptions]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_subscriptions</remote-alias>
+              <ordinal>1</ordinal>
+              <family>mrr_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>active_accounts</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_accounts]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_accounts</remote-alias>
+              <ordinal>2</ordinal>
+              <family>mrr_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mrr</remote-alias>
+              <ordinal>3</ordinal>
+              <family>mrr_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[arr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arr</remote-alias>
+              <ordinal>4</ordinal>
+              <family>mrr_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='mrr_monthly.csv' id='mrr_monthly.csv_100DC8D1C2854E4988397211EAB8897E'>
+            <properties context=''>
+              <relation connection='textscan.0ui4vk31uejy4616o15tz19e0vc1' name='mrr_monthly.csv' table='[mrr_monthly#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='month_start' ordinal='0' />
+                  <column datatype='integer' name='active_subscriptions' ordinal='1' />
+                  <column datatype='integer' name='active_accounts' ordinal='2' />
+                  <column datatype='integer' name='mrr' ordinal='3' />
+                  <column datatype='integer' name='arr' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='mrr_movement' inline='true' name='federated.0dscgnz1vlju5f15wwcc90wyn0dn' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='mrr_movement' name='textscan.04xubsq0gkrcj7182ywr11dg3jnp'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='mrr_movement.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.04xubsq0gkrcj7182ywr11dg3jnp' name='mrr_movement.csv' table='[mrr_movement#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='month_start' ordinal='0' />
+            <column datatype='integer' name='starting_mrr' ordinal='1' />
+            <column datatype='integer' name='new_mrr' ordinal='2' />
+            <column datatype='integer' name='expansion_mrr' ordinal='3' />
+            <column datatype='integer' name='contraction_mrr' ordinal='4' />
+            <column datatype='integer' name='churned_mrr' ordinal='5' />
+            <column datatype='integer' name='ending_mrr' ordinal='6' />
+            <column datatype='real' name='grr' ordinal='7' />
+            <column datatype='real' name='nrr' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>starting_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[starting_mrr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>starting_mrr</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>new_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[new_mrr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>new_mrr</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>expansion_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[expansion_mrr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>expansion_mrr</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contraction_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contraction_mrr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>contraction_mrr</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>churned_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[churned_mrr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>churned_mrr</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ending_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ending_mrr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>ending_mrr</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grr</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[grr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>grr</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nrr</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[nrr]</local-name>
+            <parent-name>[mrr_movement.csv]</parent-name>
+            <remote-alias>nrr</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='mrr_movement.csv' datatype='table' name='[__tableau_internal_object_id__].[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]' role='measure' type='quantitative' />
+      <column caption='Churned Mrr' datatype='integer' name='[churned_mrr]' role='measure' type='quantitative' />
+      <column caption='Contraction Mrr' datatype='integer' name='[contraction_mrr]' role='measure' type='quantitative' />
+      <column caption='Ending Mrr' datatype='integer' name='[ending_mrr]' role='measure' type='quantitative' />
+      <column caption='Expansion Mrr' datatype='integer' name='[expansion_mrr]' role='measure' type='quantitative' />
+      <column caption='Grr' datatype='real' name='[grr]' role='measure' type='quantitative' />
+      <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+      <column caption='New Mrr' datatype='integer' name='[new_mrr]' role='measure' type='quantitative' />
+      <column caption='Nrr' datatype='real' name='[nrr]' role='measure' type='quantitative' />
+      <column caption='Starting Mrr' datatype='integer' name='[starting_mrr]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_0e2jld71u7nbhu16f1tf01pax3q1.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/25/2026 10:18:19 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_start</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_start</remote-alias>
+              <ordinal>0</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>starting_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[starting_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>starting_mrr</remote-alias>
+              <ordinal>1</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>new_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[new_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>new_mrr</remote-alias>
+              <ordinal>2</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>expansion_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[expansion_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>expansion_mrr</remote-alias>
+              <ordinal>3</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contraction_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contraction_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contraction_mrr</remote-alias>
+              <ordinal>4</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>churned_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[churned_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>churned_mrr</remote-alias>
+              <ordinal>5</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ending_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ending_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ending_mrr</remote-alias>
+              <ordinal>6</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>grr</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[grr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>grr</remote-alias>
+              <ordinal>7</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>nrr</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[nrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>nrr</remote-alias>
+              <ordinal>8</ordinal>
+              <family>mrr_movement.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='mrr_movement.csv' id='mrr_movement.csv_76E4EEA210104B5E859CA31EDEFE13AA'>
+            <properties context=''>
+              <relation connection='textscan.04xubsq0gkrcj7182ywr11dg3jnp' name='mrr_movement.csv' table='[mrr_movement#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='month_start' ordinal='0' />
+                  <column datatype='integer' name='starting_mrr' ordinal='1' />
+                  <column datatype='integer' name='new_mrr' ordinal='2' />
+                  <column datatype='integer' name='expansion_mrr' ordinal='3' />
+                  <column datatype='integer' name='contraction_mrr' ordinal='4' />
+                  <column datatype='integer' name='churned_mrr' ordinal='5' />
+                  <column datatype='integer' name='ending_mrr' ordinal='6' />
+                  <column datatype='real' name='grr' ordinal='7' />
+                  <column datatype='real' name='nrr' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='cohort_revenue' inline='true' name='federated.0g8uz1j176xmtq11wl4ty1bx7nbo' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='cohort_revenue' name='textscan.0a2tqhh1ca4jim1dkeo1m09ttpv0'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='cohort_revenue.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0a2tqhh1ca4jim1dkeo1m09ttpv0' name='cohort_revenue.csv' table='[cohort_revenue#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='cohort_month' ordinal='0' />
+            <column datatype='integer' name='months_since_signup' ordinal='1' />
+            <column datatype='integer' name='cohort_size' ordinal='2' />
+            <column datatype='integer' name='active_accounts' ordinal='3' />
+            <column datatype='integer' name='cohort_mrr' ordinal='4' />
+            <column datatype='real' name='net_rev_retention_index' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[cohort_revenue.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cohort_month</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[cohort_month]</local-name>
+            <parent-name>[cohort_revenue.csv]</parent-name>
+            <remote-alias>cohort_month</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>months_since_signup</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[months_since_signup]</local-name>
+            <parent-name>[cohort_revenue.csv]</parent-name>
+            <remote-alias>months_since_signup</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cohort_size</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[cohort_size]</local-name>
+            <parent-name>[cohort_revenue.csv]</parent-name>
+            <remote-alias>cohort_size</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>active_accounts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[active_accounts]</local-name>
+            <parent-name>[cohort_revenue.csv]</parent-name>
+            <remote-alias>active_accounts</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cohort_mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[cohort_mrr]</local-name>
+            <parent-name>[cohort_revenue.csv]</parent-name>
+            <remote-alias>cohort_mrr</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net_rev_retention_index</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[net_rev_retention_index]</local-name>
+            <parent-name>[cohort_revenue.csv]</parent-name>
+            <remote-alias>net_rev_retention_index</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='cohort_revenue.csv' datatype='table' name='[__tableau_internal_object_id__].[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]' role='measure' type='quantitative' />
+      <column caption='Active Accounts' datatype='integer' name='[active_accounts]' role='measure' type='quantitative' />
+      <column caption='Cohort Month' datatype='date' name='[cohort_month]' role='dimension' type='ordinal' />
+      <column caption='Cohort Mrr' datatype='integer' name='[cohort_mrr]' role='measure' type='quantitative' />
+      <column caption='Cohort Size' datatype='integer' name='[cohort_size]' role='measure' type='quantitative' />
+      <column caption='Months Since Signup' datatype='integer' name='[months_since_signup]' role='measure' type='quantitative' />
+      <column caption='Net Rev Retention Index' datatype='real' name='[net_rev_retention_index]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_0tykqos17k79va1fb8dtz0ph47w5.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/25/2026 10:17:47 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>cohort_month</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[cohort_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cohort_month</remote-alias>
+              <ordinal>0</ordinal>
+              <family>cohort_revenue.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>months_since_signup</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[months_since_signup]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>months_since_signup</remote-alias>
+              <ordinal>1</ordinal>
+              <family>cohort_revenue.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cohort_size</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[cohort_size]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cohort_size</remote-alias>
+              <ordinal>2</ordinal>
+              <family>cohort_revenue.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>active_accounts</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_accounts]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_accounts</remote-alias>
+              <ordinal>3</ordinal>
+              <family>cohort_revenue.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>29</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cohort_mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[cohort_mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cohort_mrr</remote-alias>
+              <ordinal>4</ordinal>
+              <family>cohort_revenue.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>300</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>net_rev_retention_index</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[net_rev_retention_index]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>net_rev_retention_index</remote-alias>
+              <ordinal>5</ordinal>
+              <family>cohort_revenue.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>277</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='cohort_revenue.csv' id='cohort_revenue.csv_03A0357024EB4D59803DAFEDC81E03EE'>
+            <properties context=''>
+              <relation connection='textscan.0a2tqhh1ca4jim1dkeo1m09ttpv0' name='cohort_revenue.csv' table='[cohort_revenue#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='cohort_month' ordinal='0' />
+                  <column datatype='integer' name='months_since_signup' ordinal='1' />
+                  <column datatype='integer' name='cohort_size' ordinal='2' />
+                  <column datatype='integer' name='active_accounts' ordinal='3' />
+                  <column datatype='integer' name='cohort_mrr' ordinal='4' />
+                  <column datatype='real' name='net_rev_retention_index' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='logo_churn_monthly' inline='true' name='federated.0opitbr0h6sys319pk01s1d65q77' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='logo_churn_monthly' name='textscan.1npuyzk1qgq0471c62l8z1i316q5'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='logo_churn_monthly.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1npuyzk1qgq0471c62l8z1i316q5' name='logo_churn_monthly.csv' table='[logo_churn_monthly#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='month_start' ordinal='0' />
+            <column datatype='integer' name='active_accounts_start' ordinal='1' />
+            <column datatype='integer' name='churned_accounts' ordinal='2' />
+            <column datatype='real' name='logo_churn_rate' ordinal='3' />
+            <column datatype='real' name='logo_retention_rate' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[logo_churn_monthly.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[logo_churn_monthly.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>active_accounts_start</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[active_accounts_start]</local-name>
+            <parent-name>[logo_churn_monthly.csv]</parent-name>
+            <remote-alias>active_accounts_start</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>churned_accounts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[churned_accounts]</local-name>
+            <parent-name>[logo_churn_monthly.csv]</parent-name>
+            <remote-alias>churned_accounts</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>logo_churn_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[logo_churn_rate]</local-name>
+            <parent-name>[logo_churn_monthly.csv]</parent-name>
+            <remote-alias>logo_churn_rate</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>logo_retention_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[logo_retention_rate]</local-name>
+            <parent-name>[logo_churn_monthly.csv]</parent-name>
+            <remote-alias>logo_retention_rate</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='logo_churn_monthly.csv' datatype='table' name='[__tableau_internal_object_id__].[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]' role='measure' type='quantitative' />
+      <column caption='Active Accounts Start' datatype='integer' name='[active_accounts_start]' role='measure' type='quantitative' />
+      <column caption='Churned Accounts' datatype='integer' name='[churned_accounts]' role='measure' type='quantitative' />
+      <column caption='Logo Churn Rate' datatype='real' name='[logo_churn_rate]' role='measure' type='quantitative' />
+      <column caption='Logo Retention Rate' datatype='real' name='[logo_retention_rate]' role='measure' type='quantitative' />
+      <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_01oev3e0ynnwra1fgnaeb0jefzjl.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/25/2026 10:17:54 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_start</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_start</remote-alias>
+              <ordinal>0</ordinal>
+              <family>logo_churn_monthly.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>active_accounts_start</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_accounts_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_accounts_start</remote-alias>
+              <ordinal>1</ordinal>
+              <family>logo_churn_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>churned_accounts</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[churned_accounts]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>churned_accounts</remote-alias>
+              <ordinal>2</ordinal>
+              <family>logo_churn_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>logo_churn_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[logo_churn_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>logo_churn_rate</remote-alias>
+              <ordinal>3</ordinal>
+              <family>logo_churn_monthly.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>logo_retention_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[logo_retention_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>logo_retention_rate</remote-alias>
+              <ordinal>4</ordinal>
+              <family>logo_churn_monthly.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='logo_churn_monthly.csv' id='logo_churn_monthly.csv_917C19453C0B49888A4F18783B068867'>
+            <properties context=''>
+              <relation connection='textscan.1npuyzk1qgq0471c62l8z1i316q5' name='logo_churn_monthly.csv' table='[logo_churn_monthly#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='month_start' ordinal='0' />
+                  <column datatype='integer' name='active_accounts_start' ordinal='1' />
+                  <column datatype='integer' name='churned_accounts' ordinal='2' />
+                  <column datatype='real' name='logo_churn_rate' ordinal='3' />
+                  <column datatype='real' name='logo_retention_rate' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='subscriptions_clean' inline='true' name='federated.168y1tl185grh91byoi6h0lcmzab' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='subscriptions_clean' name='textscan.12tkpmp0ljmab715hud8n1vbwij7'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='subscriptions_clean.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.12tkpmp0ljmab715hud8n1vbwij7' name='subscriptions_clean.csv' table='[subscriptions_clean#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='subscription_id' ordinal='0' />
+            <column datatype='string' name='account_id' ordinal='1' />
+            <column datatype='string' name='plan_tier' ordinal='2' />
+            <column datatype='string' name='billing_frequency' ordinal='3' />
+            <column datatype='integer' name='seats' ordinal='4' />
+            <column datatype='date' name='start_date' ordinal='5' />
+            <column datatype='date' name='end_date' ordinal='6' />
+            <column datatype='integer' name='mrr_amount' ordinal='7' />
+            <column datatype='integer' name='arr_amount' ordinal='8' />
+            <column datatype='boolean' name='is_trial' ordinal='9' />
+            <column datatype='boolean' name='churn_flag' ordinal='10' />
+            <column datatype='boolean' name='is_active' ordinal='11' />
+            <column datatype='boolean' name='is_paying' ordinal='12' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>subscription_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[subscription_id]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>subscription_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>account_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[account_id]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>account_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>plan_tier</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[plan_tier]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>plan_tier</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>billing_frequency</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[billing_frequency]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>billing_frequency</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>seats</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[seats]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>seats</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>start_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[start_date]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>start_date</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>end_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[end_date]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>end_date</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mrr_amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mrr_amount]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>mrr_amount</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arr_amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[arr_amount]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>arr_amount</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_trial</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_trial]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>is_trial</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>churn_flag</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[churn_flag]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>churn_flag</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_active</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_active]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>is_active</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_paying</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_paying]</local-name>
+            <parent-name>[subscriptions_clean.csv]</parent-name>
+            <remote-alias>is_paying</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='subscriptions_clean.csv' datatype='table' name='[__tableau_internal_object_id__].[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]' role='measure' type='quantitative' />
+      <column caption='Account Id' datatype='string' name='[account_id]' role='dimension' type='nominal' />
+      <column caption='Arr Amount' datatype='integer' name='[arr_amount]' role='measure' type='quantitative' />
+      <column caption='Billing Frequency' datatype='string' name='[billing_frequency]' role='dimension' type='nominal' />
+      <column caption='Churn Flag' datatype='boolean' name='[churn_flag]' role='dimension' type='nominal' />
+      <column caption='End Date' datatype='date' name='[end_date]' role='dimension' type='ordinal' />
+      <column caption='Is Active' datatype='boolean' name='[is_active]' role='dimension' type='nominal' />
+      <column caption='Is Paying' datatype='boolean' name='[is_paying]' role='dimension' type='nominal' />
+      <column caption='Is Trial' datatype='boolean' name='[is_trial]' role='dimension' type='nominal' />
+      <column caption='Mrr Amount' datatype='integer' name='[mrr_amount]' role='measure' type='quantitative' />
+      <column caption='Plan Tier' datatype='string' name='[plan_tier]' role='dimension' type='nominal' />
+      <column caption='Seats' datatype='integer' name='[seats]' role='measure' type='quantitative' />
+      <column caption='Start Date' datatype='date' name='[start_date]' role='dimension' type='ordinal' />
+      <column caption='Subscription Id' datatype='string' name='[subscription_id]' role='dimension' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_17e3qwm1qzkezg1abv1qx0078b54.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/25/2026 10:18:27 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>subscription_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[subscription_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>subscription_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5000</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>account_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[account_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>account_id</remote-alias>
+              <ordinal>1</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>606</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>plan_tier</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[plan_tier]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>plan_tier</remote-alias>
+              <ordinal>2</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>billing_frequency</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[billing_frequency]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>billing_frequency</remote-alias>
+              <ordinal>3</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>seats</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[seats]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>seats</remote-alias>
+              <ordinal>4</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>116</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>start_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[start_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>start_date</remote-alias>
+              <ordinal>5</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>600</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>end_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[end_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>end_date</remote-alias>
+              <ordinal>6</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>151</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mrr_amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[mrr_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mrr_amount</remote-alias>
+              <ordinal>7</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>284</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arr_amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[arr_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arr_amount</remote-alias>
+              <ordinal>8</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>284</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_trial</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_trial]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_trial</remote-alias>
+              <ordinal>9</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>churn_flag</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[churn_flag]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>churn_flag</remote-alias>
+              <ordinal>10</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_active</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_active]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_active</remote-alias>
+              <ordinal>11</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_paying</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_paying]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_paying</remote-alias>
+              <ordinal>12</ordinal>
+              <family>subscriptions_clean.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='subscriptions_clean.csv' id='subscriptions_clean.csv_738053B1F64C4A8D8422CA396F7FF687'>
+            <properties context=''>
+              <relation connection='textscan.12tkpmp0ljmab715hud8n1vbwij7' name='subscriptions_clean.csv' table='[subscriptions_clean#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='subscription_id' ordinal='0' />
+                  <column datatype='string' name='account_id' ordinal='1' />
+                  <column datatype='string' name='plan_tier' ordinal='2' />
+                  <column datatype='string' name='billing_frequency' ordinal='3' />
+                  <column datatype='integer' name='seats' ordinal='4' />
+                  <column datatype='date' name='start_date' ordinal='5' />
+                  <column datatype='date' name='end_date' ordinal='6' />
+                  <column datatype='integer' name='mrr_amount' ordinal='7' />
+                  <column datatype='integer' name='arr_amount' ordinal='8' />
+                  <column datatype='boolean' name='is_trial' ordinal='9' />
+                  <column datatype='boolean' name='churn_flag' ordinal='10' />
+                  <column datatype='boolean' name='is_active' ordinal='11' />
+                  <column datatype='boolean' name='is_paying' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='arpu_monthly' inline='true' name='federated.19jr0ys0i73am918z9vue1w54aqk' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='arpu_monthly' name='textscan.10q41pa07flkjy10jn4nf0osjl5f'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='arpu_monthly.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.10q41pa07flkjy10jn4nf0osjl5f' name='arpu_monthly.csv' table='[arpu_monthly#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='month_start' ordinal='0' />
+            <column datatype='integer' name='mrr' ordinal='1' />
+            <column datatype='integer' name='active_accounts' ordinal='2' />
+            <column datatype='real' name='arpu' ordinal='3' />
+            <column datatype='real' name='arpu_per_seat' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[arpu_monthly.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[arpu_monthly.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mrr</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mrr]</local-name>
+            <parent-name>[arpu_monthly.csv]</parent-name>
+            <remote-alias>mrr</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>active_accounts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[active_accounts]</local-name>
+            <parent-name>[arpu_monthly.csv]</parent-name>
+            <remote-alias>active_accounts</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arpu</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[arpu]</local-name>
+            <parent-name>[arpu_monthly.csv]</parent-name>
+            <remote-alias>arpu</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arpu_per_seat</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[arpu_per_seat]</local-name>
+            <parent-name>[arpu_monthly.csv]</parent-name>
+            <remote-alias>arpu_per_seat</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu_per_seat:qk]&quot;' value='ARPU per Seat ($)' />
+          <alias key='&quot;[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu:qk]&quot;' value='ARPU per Accounts' />
+        </aliases>
+      </column>
+      <column caption='arpu_monthly.csv' datatype='table' name='[__tableau_internal_object_id__].[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]' role='measure' type='quantitative' />
+      <column caption='Active Accounts' datatype='integer' name='[active_accounts]' role='measure' type='quantitative' />
+      <column caption='Arpu' datatype='real' name='[arpu]' role='measure' type='quantitative' />
+      <column caption='Arpu Per Seat' datatype='real' name='[arpu_per_seat]' role='measure' type='quantitative' />
+      <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+      <column caption='Mrr' datatype='integer' name='[mrr]' role='measure' type='quantitative' />
+      <column-instance column='[arpu]' derivation='Avg' name='[avg:arpu:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[arpu_per_seat]' derivation='Avg' name='[avg:arpu_per_seat:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[arpu_per_seat]' derivation='Sum' name='[sum:arpu_per_seat:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_0syx8ac1274xq01786u2y0itpt48.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/26/2026 11:11:54 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_start</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_start</remote-alias>
+              <ordinal>0</ordinal>
+              <family>arpu_monthly.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mrr</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[mrr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mrr</remote-alias>
+              <ordinal>1</ordinal>
+              <family>arpu_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>active_accounts</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_accounts]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_accounts</remote-alias>
+              <ordinal>2</ordinal>
+              <family>arpu_monthly.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arpu</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[arpu]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arpu</remote-alias>
+              <ordinal>3</ordinal>
+              <family>arpu_monthly.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arpu_per_seat</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[arpu_per_seat]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arpu_per_seat</remote-alias>
+              <ordinal>4</ordinal>
+              <family>arpu_monthly.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu_per_seat:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.19jr0ys0i73am918z9vue1w54aqk].[sum:arpu_per_seat:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='arpu_monthly.csv' id='arpu_monthly.csv_BD4B3C1AFFC244AA8EA2A6DA6D41799A'>
+            <properties context=''>
+              <relation connection='textscan.10q41pa07flkjy10jn4nf0osjl5f' name='arpu_monthly.csv' table='[arpu_monthly#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='month_start' ordinal='0' />
+                  <column datatype='integer' name='mrr' ordinal='1' />
+                  <column datatype='integer' name='active_accounts' ordinal='2' />
+                  <column datatype='real' name='arpu' ordinal='3' />
+                  <column datatype='real' name='arpu_per_seat' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='ltv_summary' inline='true' name='federated.1rnu3ou10sc2e315rc9o10skg4qs' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='ltv_summary' name='textscan.0p2unrm07x4a5z1de0vih14dc8za'>
+            <connection class='textscan' directory='C:/Users/yanin/Projects/saas-fpna-dashboard/data/processed' filename='ltv_summary.csv' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0p2unrm07x4a5z1de0vih14dc8za' name='ltv_summary.csv' table='[ltv_summary#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='real' name='avg_monthly_arpu' ordinal='0' />
+            <column datatype='real' name='latest_monthly_arpu' ordinal='1' />
+            <column datatype='real' name='avg_monthly_logo_churn' ordinal='2' />
+            <column datatype='real' name='implied_lifetime_months' ordinal='3' />
+            <column datatype='real' name='ltv_gross' ordinal='4' />
+            <column datatype='real' name='assumed_gross_margin' ordinal='5' />
+            <column datatype='real' name='ltv_margin_adjusted' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_monthly_arpu</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_monthly_arpu]</local-name>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias>avg_monthly_arpu</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>latest_monthly_arpu</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[latest_monthly_arpu]</local-name>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias>latest_monthly_arpu</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_monthly_logo_churn</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_monthly_logo_churn]</local-name>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias>avg_monthly_logo_churn</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>implied_lifetime_months</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[implied_lifetime_months]</local-name>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias>implied_lifetime_months</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ltv_gross</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ltv_gross]</local-name>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias>ltv_gross</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>assumed_gross_margin</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[assumed_gross_margin]</local-name>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias>assumed_gross_margin</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ltv_margin_adjusted</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ltv_margin_adjusted]</local-name>
+            <parent-name>[ltv_summary.csv]</parent-name>
+            <remote-alias>ltv_margin_adjusted</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='ltv_summary.csv' datatype='table' name='[__tableau_internal_object_id__].[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]' role='measure' type='quantitative' />
+      <column caption='Assumed Gross Margin' datatype='real' name='[assumed_gross_margin]' role='measure' type='quantitative' />
+      <column caption='Avg Monthly Arpu' datatype='real' name='[avg_monthly_arpu]' role='measure' type='quantitative' />
+      <column caption='Avg Monthly Logo Churn' datatype='real' name='[avg_monthly_logo_churn]' role='measure' type='quantitative' />
+      <column caption='Implied Lifetime Months' datatype='real' name='[implied_lifetime_months]' role='measure' type='quantitative' />
+      <column caption='Latest Monthly Arpu' datatype='real' name='[latest_monthly_arpu]' role='measure' type='quantitative' />
+      <column caption='Ltv Gross' datatype='real' name='[ltv_gross]' role='measure' type='quantitative' />
+      <column caption='Ltv Margin Adjusted' datatype='real' name='[ltv_margin_adjusted]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/yanin/AppData/Local/Temp/TableauTemp/#TableauTemp_01qn0hl0apv4cl13r9d8b03nu6e0.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/25/2026 10:18:00 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>avg_monthly_arpu</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_monthly_arpu]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_monthly_arpu</remote-alias>
+              <ordinal>0</ordinal>
+              <family>ltv_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>latest_monthly_arpu</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[latest_monthly_arpu]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>latest_monthly_arpu</remote-alias>
+              <ordinal>1</ordinal>
+              <family>ltv_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_monthly_logo_churn</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_monthly_logo_churn]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_monthly_logo_churn</remote-alias>
+              <ordinal>2</ordinal>
+              <family>ltv_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>implied_lifetime_months</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[implied_lifetime_months]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>implied_lifetime_months</remote-alias>
+              <ordinal>3</ordinal>
+              <family>ltv_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ltv_gross</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ltv_gross]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ltv_gross</remote-alias>
+              <ordinal>4</ordinal>
+              <family>ltv_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>assumed_gross_margin</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[assumed_gross_margin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>assumed_gross_margin</remote-alias>
+              <ordinal>5</ordinal>
+              <family>ltv_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ltv_margin_adjusted</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ltv_margin_adjusted]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ltv_margin_adjusted</remote-alias>
+              <ordinal>6</ordinal>
+              <family>ltv_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[ltv_summary.csv_2E20D295282A46C381A12611642B68C3]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='ltv_summary.csv' id='ltv_summary.csv_2E20D295282A46C381A12611642B68C3'>
+            <properties context=''>
+              <relation connection='textscan.0p2unrm07x4a5z1de0vih14dc8za' name='ltv_summary.csv' table='[ltv_summary#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='real' name='avg_monthly_arpu' ordinal='0' />
+                  <column datatype='real' name='latest_monthly_arpu' ordinal='1' />
+                  <column datatype='real' name='avg_monthly_logo_churn' ordinal='2' />
+                  <column datatype='real' name='implied_lifetime_months' ordinal='3' />
+                  <column datatype='real' name='ltv_gross' ordinal='4' />
+                  <column datatype='real' name='assumed_gross_margin' ordinal='5' />
+                  <column datatype='real' name='ltv_margin_adjusted' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Highlight 1 (generated)' name='[Action1_936CD0EB1BCC4308BF6719DA5FA0FBC9]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='ARPU: account value rising, per-seat price flat' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Measure Names' />
+        <param name='target' value='ARPU: account value rising, per-seat price flat' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='ARPU: account value rising, per-seat price flat'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>ARPU: account value rising, per-seat price flat</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location id='ARPUaccountvaluerisingper-seatpriceflat' path='/workbooks/saas-fpna-dashboard' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='arpu_monthly' name='federated.19jr0ys0i73am918z9vue1w54aqk' />
+          </datasources>
+          <datasource-dependencies datasource='federated.19jr0ys0i73am918z9vue1w54aqk'>
+            <column caption='Arpu' datatype='real' name='[arpu]' role='measure' type='quantitative' />
+            <column caption='Arpu Per Seat' datatype='real' name='[arpu_per_seat]' role='measure' type='quantitative' />
+            <column-instance column='[arpu]' derivation='Avg' name='[avg:arpu:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[arpu_per_seat]' derivation='Avg' name='[avg:arpu_per_seat:qk]' pivot='key' type='quantitative' />
+            <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+            <column-instance column='[month_start]' derivation='Week-Trunc' name='[twk:month_start:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu:qk]' field-type='quantitative' max='20294.139771721333' min='396.22156374051946' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu_per_seat:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.19jr0ys0i73am918z9vue1w54aqk].[twk:month_start:qk]' field-type='quantitative' major-origin='#2023-01-01 00:00:00#' major-spacing='1.0' major-units='months' minor-origin='#2023-01-01 00:00:00#' minor-spacing='1.0' minor-units='months' scope='cols' type='space' />
+            <format attr='title' class='0' field='[federated.19jr0ys0i73am918z9vue1w54aqk].[twk:month_start:qk]' scope='cols' value='Time' />
+            <format attr='title' class='0' field='[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu:qk]' scope='rows' value='ARPU per Account ($)' />
+            <format attr='title' class='0' field='[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu_per_seat:qk]' scope='rows' value='ARPU per Seat ($)' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.19jr0ys0i73am918z9vue1w54aqk].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.19jr0ys0i73am918z9vue1w54aqk].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu_per_seat:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.19jr0ys0i73am918z9vue1w54aqk].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu:qk] + [federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu_per_seat:qk])</rows>
+        <cols>[federated.19jr0ys0i73am918z9vue1w54aqk].[twk:month_start:qk]</cols>
+      </table>
+      <simple-id uuid='{152575B8-55D7-4FE9-8762-CC8BDBA64C1C}' />
+    </worksheet>
+    <worksheet name='Gross Revenue Churn — Monthly'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Gross Revenue Churn — Monthly</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location id='GrossRevenueChurnMonthly' path='/workbooks/saas-fpna-dashboard' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='revenue_churn_monthly' name='federated.000k9gl01a1w6r1g2h9ma0loopd3' />
+          </datasources>
+          <datasource-dependencies datasource='federated.000k9gl01a1w6r1g2h9ma0loopd3'>
+            <column-instance column='[churned_mrr]' derivation='Avg' name='[avg:churned_mrr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[gross_rev_churn_rate]' derivation='Avg' name='[avg:gross_rev_churn_rate:qk]' pivot='key' type='quantitative' />
+            <column caption='Churned Mrr' datatype='integer' name='[churned_mrr]' role='measure' type='quantitative' />
+            <column caption='Gross Rev Churn Rate' datatype='real' name='[gross_rev_churn_rate]' role='measure' type='quantitative' />
+            <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+            <column-instance column='[month_start]' derivation='Month-Trunc' name='[tmn:month_start:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]' field-type='quantitative' fold='true' max='0.070000000000000007' min='0.0' range-type='fixed' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:churned_mrr:qk]' scope='rows' value='Churnned MRR ($)' />
+            <format attr='title' class='0' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]' scope='rows' value='Churn rate (%)' />
+            <encoding attr='space' class='0' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[tmn:month_start:qk]' field-type='quantitative' max='#2025-01-01 13:12:00#' min='#2022-11-25 10:48:00#' range-type='fixed' scope='cols' type='space' />
+            <format attr='title' class='0' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[tmn:month_start:qk]' scope='cols' value='Time' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='omit-on-special' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]' value='false' />
+            <format attr='break-on-special' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:churned_mrr:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing custom-mark-size-in-axis-units='1.0' mark-alignment='mark-alignment-left' mark-sizing-setting='marks-scaling-on' use-custom-mark-size='false' />
+            <encodings>
+              <color column='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:churned_mrr:qk] + [federated.000k9gl01a1w6r1g2h9ma0loopd3].[avg:gross_rev_churn_rate:qk])</rows>
+        <cols>[federated.000k9gl01a1w6r1g2h9ma0loopd3].[tmn:month_start:qk]</cols>
+      </table>
+      <simple-id uuid='{ECABF4C0-5E47-44CB-BA08-63697C3C12D5}' />
+    </worksheet>
+    <worksheet name='MRR by Plan Tier'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>MRR by Plan Tier.</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location id='MRRbyPlanTier' path='/workbooks/saas-fpna-dashboard' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mrr_monthly_by_plan' name='federated.08sm9cg0c2my9e16c0a8z0r9ywxx' />
+          </datasources>
+          <datasource-dependencies datasource='federated.08sm9cg0c2my9e16c0a8z0r9ywxx'>
+            <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+            <column caption='Mrr' datatype='integer' name='[mrr]' role='measure' type='quantitative' />
+            <column-instance column='[plan_tier]' derivation='None' name='[none:plan_tier:nk]' pivot='key' type='nominal' />
+            <column caption='Plan Tier' datatype='string' name='[plan_tier]' role='dimension' type='nominal' />
+            <column-instance column='[mrr]' derivation='Sum' name='[sum:mrr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month_start]' derivation='Month-Trunc' name='[tmn:month_start:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[none:plan_tier:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Basic&quot;</bucket>
+              <bucket>&quot;Pro&quot;</bucket>
+              <bucket>&quot;Enterprise&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[tmn:month_start:qk]' scope='cols' value='Time' />
+            <format attr='title' class='0' field='[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[sum:mrr:qk]' scope='rows' value='MRR ($)' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[none:plan_tier:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[sum:mrr:qk]</rows>
+        <cols>[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[tmn:month_start:qk]</cols>
+      </table>
+      <simple-id uuid='{739AC56E-A1F8-4111-A79B-E3B13264E9D3}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='198'>
+    <window class='worksheet' name='ARPU: account value rising, per-seat price flat'>
+      <cards>
+        <edge name='left'>
+          <strip size='192'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.19jr0ys0i73am918z9vue1w54aqk].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <selection-collection>
+          <node-selection select-tuples='false'>
+            <oriented-node-reference orientation='vertical'>
+              <node-reference>
+                <axis>[federated.19jr0ys0i73am918z9vue1w54aqk].[avg:arpu_per_seat:qk]</axis>
+              </node-reference>
+              <page-reference />
+            </oriented-node-reference>
+          </node-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.19jr0ys0i73am918z9vue1w54aqk].[yr:month_start:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{250B720D-19D6-40EF-B302-3BADF4637E8F}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Gross Revenue Churn — Monthly'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.000k9gl01a1w6r1g2h9ma0loopd3].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.000k9gl01a1w6r1g2h9ma0loopd3].[yr:month_start:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8F8E1629-1339-42E7-9A6C-7948140DB47B}' />
+    </window>
+    <window class='worksheet' name='MRR by Plan Tier'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[none:plan_tier:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[none:plan_tier:nk]</field>
+            <field>[federated.08sm9cg0c2my9e16c0a8z0r9ywxx].[yr:month_start:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{296C040D-FB66-4ED0-B1E8-307139011804}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='ARPU: account value rising, per-seat price flat' width='192'>
+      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
+      AAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Gross Revenue Churn — Monthly' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='MRR by Plan Tier' width='192'>
+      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
+      SUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
